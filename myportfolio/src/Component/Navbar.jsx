@@ -54,7 +54,7 @@ const Navbar = () => {
 
   const OpenPDF = () => {
 
-    const url = `https://drive.google.com/file/d/1HAA67WXoT7UBAxERxif4m7xW_5ibD2eh/view?usp=share_link`
+    const url = `https://drive.google.com/file/d/1H_GOgS8zDmqHT_GypVHlMnVF2AVxOGx5/view?usp=sharing`
     window.open(url,'_blank');
 
 
