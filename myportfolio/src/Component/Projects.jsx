@@ -320,7 +320,7 @@ const projectsData = [
     ],
     liveLinks: [{ label: "dpswt.com", href: "https://dpswt.com" }],
     github: "https://github.com/ravishukla21",
-    isOnGithub: true,
+    isOnGithub: false,
   },
   {
     pc_screenshot: "newprojects/driveluxurywebsite.png",
@@ -339,11 +339,11 @@ const projectsData = [
     liveLinks: [
       {
         label: "Google Play",
-        href: "https://play.google.com/store/apps",
+        href: "https://play.google.com/store/apps/details?id=com.driveluxury.client&pcampaignid=web_share",
       },
     ],
     github: "https://github.com/ravishukla21",
-    isOnGithub: true,
+    isOnGithub: false,
   },
   {
     pc_screenshot: "newprojects/trifitwebsite.png",
@@ -363,8 +363,10 @@ const projectsData = [
     ],
     liveLinks: [
       { label: "TriFit.life", href: "https://trifit.life" },
-      { label: "Google Play", href: "https://play.google.com/store/apps" },
-      { label: "App Store", href: "https://apps.apple.com" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.trifit.wellness&hl=en_IN" },
+      { label: "App Store", href: "https://apps.apple.com/in/app/trifit-life/id6740154473" },
+
+
     ],
     github: "https://github.com/ravishukla21",
     isOnGithub: false,
